@@ -36,3 +36,7 @@ No data ships with this repo. Bring bars you are licensed to use.
 The published study's main results came from an earlier, fuller version of this test with a
 richer pivot-strength rule. This script uses a simpler swing-pivot rule, so its numbers on the
 same data won't match exactly. The method (touch, hold, break, fake anchors) is the same.
+
+## More tests
+
+- [cme-gaps/](cme-gaps/): do Bitcoin CME gaps fill more often than fake gaps the same size?
